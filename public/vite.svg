@@ -1,0 +1,46 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#e6e6e6"></rect>
+
+  <!-- Connecting arms -->
+  <g fill="#7B1FA2">
+    <!-- Top -->
+    <rect x="235" y="120" width="30" height="100" rx="15"></rect>
+    <!-- Bottom -->
+    <rect x="235" y="280" width="30" height="100" rx="15"></rect>
+    <!-- Left -->
+    <rect x="120" y="235" width="100" height="30" rx="15"></rect>
+    <!-- Right -->
+    <rect x="280" y="235" width="100" height="30" rx="15"></rect>
+    <!-- Top-left -->
+    <rect x="155" y="155" width="30" height="100" rx="15" transform="rotate(-45 170 205)"></rect>
+    <!-- Top-right -->
+    <rect x="315" y="155" width="30" height="100" rx="15" transform="rotate(45 330 205)"></rect>
+  </g>
+
+  <!-- Outer circles -->
+  <g fill="#7B1FA2">
+    <circle cx="250" cy="90" r="55"></circle>
+    <circle cx="250" cy="410" r="55"></circle>
+    <circle cx="90" cy="250" r="55"></circle>
+    <circle cx="410" cy="250" r="55"></circle>
+    <circle cx="145" cy="145" r="55"></circle>
+    <circle cx="355" cy="145" r="55"></circle>
+  </g>
+
+  <!-- Center circle -->
+  <circle cx="250" cy="250" r="60" fill="#00C4CC"></circle>
+
+  <!-- Small white highlights -->
+  <g fill="white">
+    <circle cx="280" cy="70" r="12"></circle>
+    <circle cx="430" cy="220" r="12"></circle>
+    <circle cx="290" cy="430" r="12"></circle>
+    <circle cx="70" cy="280" r="12"></circle>
+    <circle cx="130" cy="130" r="12"></circle>
+    <circle cx="370" cy="130" r="12"></circle>
+    <circle cx="280" cy="230" r="12"></circle>
+  </g>
+
+</svg>
